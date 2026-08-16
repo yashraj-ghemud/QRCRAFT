@@ -1,5 +1,32 @@
-# QRCRAFT
-> AI-powered QR Code Studio — a Next.js (App Router) TypeScript frontend that provides a studio UI for generating, customizing, scanning and tracking QR codes.
+<p align="center">
+  <img src="./.github/readme-assets/signal.gif" alt="Animated signal / product visual for QRCRAFT" width="100%" />
+</p>
+
+<h1 align="center">QRCRAFT</h1>
+
+<p align="center"><strong>AI-powered QR Code Studio — a Next.js (App Router) TypeScript frontend that provides a studio UI for generating, customizing, scanning and tracking QR codes.</strong></p>
+
+<p align="center"><code>REPO//SIGNAL</code> · <code>SIGNAL / PRODUCT</code> · <code>LOOPING README EXPERIENCE</code></p>
+
+## Live signal
+
+| Lens | Readout |
+| --- | --- |
+| Portfolio lane | **SIGNAL / PRODUCT** |
+| Code surface | **107** tracked files observed |
+| Primary materials | **React TSX, TypeScript, Markdown, JSON** |
+| Verification | **0** test-related files observed |
+
+> A moving scan of the project surface. The animated frame above is a lightweight visual signature; the sections below remain the source of truth for implementation details.
+
+## Motion map
+
+`SIGNAL` → `SHAPE` → `RELEASE`
+
+Use the animated banner as the first signal, then move into the implementation dossier. The recommended next step is to verify the documented setup command against the repository scripts before extending the project.
+
+<details open>
+<summary><strong>Open the full project dossier</strong></summary>
 
 ## Overview
 QRCRAFT is a modern Next.js + TypeScript application focused on client-side QR workflows. The repository contains a full frontend studio (React 19, Next.js 16 App Router) with UI components, an AI chat component, QR rendering and scanning UI, Prisma client initialization, deployment glue (server.js / start-server.js), and a Render service manifest.
@@ -88,3 +115,9 @@ If you want to inspect and run locally, start by:
 
 ## License
 The repository's existing README text states "MIT". The supplied dossier did not include a LICENSE file; contributors should confirm and add an explicit LICENSE file if the MIT license is intended.
+
+</details>
+
+---
+
+<p align="center"><sub>README motion system · visual layer by RepoSignal · implementation details remain project-specific</sub></p>
